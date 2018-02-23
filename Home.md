@@ -1,0 +1,10 @@
+Please check out the next generation of handling ABAP Code:
+
+For historical reasons you can also dig into:
+
+SAPlink is a project that aims to make it easier to share ABAP developments between programmers. It provides the ability to easily distribute and package custom objects.
+
+To download the latest Version please navigate in the SVN tab to trunk/build where you can find SAPlink_Daily.nugg.zip which is the always latest and greatest. Then check out the SAPlink User Documentation.
+
+Please note: This is the core SAPlink project. It provides you the Plugins for ABAP classes and programs. If you need further objects please check out http://plugins.saplink.org.
+
