@@ -2,6 +2,7 @@ Please check out the next generation of handling ABAP Code:
 [[https://github.com/sapmentors/SAPlink/blob/master/wiki/abapgit_logo.svg|alt=abapgit]]
 
 For historical reasons you can also dig into:
+
 [[https://github.com/sapmentors/SAPlink/blob/master/wiki/saplink_logo.jpg|alt=saplink]]
 
 SAPlink is a project that aims to make it easier to share ABAP developments between programmers. It provides the ability to easily distribute and package custom objects.
