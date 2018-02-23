@@ -6,28 +6,28 @@ This plugin list is linked to from the [SAPlink code page](https://github.com/sa
 Please contact [Gregor Wolf](https://github.com/gregorwolf) or [other contributors](https://github.com/orgs/sapmentors/teams/saplink/members) if you want to get your plugin included here.
 
 ## Released
-* ABAP Web Dynpro (WDYN, WDYA) (requires SAPlink >= 0.1.3)
-* ABAP Web Dynpro CHIP - by Robin Vleeschhouwer
-* Badi Implementations (Classical) by Raghavendra Kumar (SXCI)
-* BI Infocube
-* BI ODS
-* BSP (WAPA)
-* BSP Extensions (WTAG)
-* Checkpoint groups (ACID)
-* DDic - Data dictionary objects (DTEL, DOMA, TABL, TTYP)
-* Documentation - SE61
-* Interfaces (INTF)
-* Function Groups (FUGR)
-* Message Class (MSAG)
-* PDF Forms
-* PDF Interface (SFPI) by Raghavendra Kumar
-* Report Variants
-* Smartforms
-* Standard Texts(DOCT)
-* Transactions
-* User parameters (PARA)
-* View clusters (VCLS)
-* XSLT
+* [ABAP Web Dynpro (WDYN, WDYA)] (requires SAPlink >= 0.1.3)](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=wdyn&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [ABAP Web Dynpro CHIP - by Robin Vleeschhouwer](http://code.google.com/p/saplink-wd-chip/downloads/list)
+* [Badi Implementations (Classical) by Raghavendra Kumar (SXCI)](http://code.google.com/p/saplink-pdfinterfaces/downloads/list)
+* [BI Infocube](http://code.google.com/p/saplink-bw/downloads/list)
+* [BI ODS](http://code.google.com/p/saplink-bw/downloads/list)
+* [BSP (WAPA)](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=wapa&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [BSP Extensions (WTAG)](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=wtag&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [Checkpoint groups (ACID)](https://code.sdn.sap.com/code/saplink-acid/subversion/node/blob/trunk/build/CLAS_ZSAPLINK_CHECKPOINT_GROUP.0.1.1.slnk)
+* [DDic - Data dictionary objects (DTEL, DOMA, TABL, TTYP)](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=ddic&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [Documentation - SE61](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=docv&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [Interfaces (INTF)](http://www.tknight.org/opensource/saplink_interface_plugin.zip)
+* [Function Groups (FUGR)](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=fugr&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [Message Class (MSAG)](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=msag&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [PDF Forms](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=sfpf&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [PDF Interface (SFPI) by Raghavendra Kumar](http://code.google.com/p/saplink-pdfinterfaces/downloads/list)
+* [Report Variants](http://code.google.com/p/saplink-plugins-ksq/downloads/list)
+* [Smartforms](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=ssfo&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [Standard Texts(DOCT)](http://code.google.com/p/sapcommander/downloads/list)
+* [Transactions](http://code.google.com/p/saplink-plugins-ksq/downloads/list)
+* [User parameters (PARA)](https://code.sdn.sap.com/code/saplink-para/subversion/node/blob/trunk/build/CLAS_ZSAPLINK_USER_PARAMETER.0.1.0.slnk)
+* [View clusters (VCLS)](https://code.sdn.sap.com/code/saplink-vcls/subversion/node/blob/trunk/build/CLAS_ZSAPLINK_VIEW_CLUSTER.0.1.0.slnk)
+* [XSLT](http://variant.ch/misc/saplink/)
 ## Alpha
 * [SICF Nodes](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=sicf&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
 * [Table Contents (TABU)](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=tabu&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
