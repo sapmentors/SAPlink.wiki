@@ -29,11 +29,11 @@ Please contact [Gregor Wolf](https://github.com/gregorwolf) or [other contributo
 * View clusters (VCLS)
 * XSLT
 ## Alpha
-* SICF Nodes
-* Table Contents (TABU)
-* Type Group
-* MIME Objects
-* Smartstyle (SSST)
-* Enhancement Implementation (ENHO)
-* Enhancement Spot (ENHS)
-Note: Please report any plugin issues directly on the project page that it is hosted on
+* [SICF Nodes](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=sicf&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [Table Contents (TABU)](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=tabu&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [Type Group] (http://code.google.com/p/saplink-typegroup/downloads/list)
+* [MIME Objects](http://code.google.com/p/sapzink/downloads/list) 
+* [Smartstyle (SSST)](http://code.google.com/p/saplink-pdfinterfaces/downloads/list)
+* [Enhancement Implementation (ENHO)](https://code.sdn.sap.com/code/saplink-plugins/subversion/node/blob/trunk/Enhancement_Implementation/CLAS_ZSAPLINK_ENH_IMPLEMENTATION.slnk)
+* [Enhancement Spot (ENHS)](https://code.sdn.sap.com/code/saplink-plugins/subversion/node/blob/trunk/Enhancement_Spot/CLAS_ZSAPLINK_ENH_SPOT.slnk)
+_Note: Please report any plugin issues directly on the project page that it is hosted on_
