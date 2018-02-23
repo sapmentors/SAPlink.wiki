@@ -6,7 +6,7 @@ This plugin list is linked to from the [SAPlink code page](https://github.com/sa
 Please contact [Gregor Wolf](https://github.com/gregorwolf) or [other contributors](https://github.com/orgs/sapmentors/teams/saplink/members) if you want to get your plugin included here.
 
 ## Released
-* [ABAP Web Dynpro (WDYN, WDYA)] (requires SAPlink >= 0.1.3)](http://code.google.com/p/saplink-plugins/downloads/list?can=2&amp;q=wdyn&amp;colspec=Filename+Summary+Uploaded+Size+DownloadCount)
+* [ABAP Web Dynpro (WDYN, WDYA)] (requires SAPlink >= 0.1.3)](http://code.google.com/p/saplink-plugins/downloads/list?can=2&q=wdyn&colspec=Filename+Summary+Uploaded+Size+DownloadCount)
 * [ABAP Web Dynpro CHIP - by Robin Vleeschhouwer](http://code.google.com/p/saplink-wd-chip/downloads/list)
 * [Badi Implementations (Classical) by Raghavendra Kumar (SXCI)](http://code.google.com/p/saplink-pdfinterfaces/downloads/list)
 * [BI Infocube](http://code.google.com/p/saplink-bw/downloads/list)
