@@ -2,8 +2,8 @@
 This plugin list is linked to from the [SAPlink code page](https://github.com/sapmentors/SAPlink),  with the goal of containing a full list of available plugins.  If you  have an available plugin that you would like to add to the list, please  contact the project owners.
 
 ## SAPlink Plugins
-[Download SAPlink Nugget containing all SAPlink-plugins from Code Exchange](https://github.com/sapmentors/SAPlink-plugins) 
-Please contact [Gregor Wolf](https://github.com/gregorwolf) or [other contributors](https://github.com/orgs/sapmentors/teams/saplink/members) if you want to get your plugin included here.
+[Download SAPlink Nugget containing all SAPlink-plugins](https://github.com/sapmentors/SAPlink-plugins) 
+Please send a pull request to this repository if you want to get your plugin included.
 
 ## Released
 * [ABAP Web Dynpro (WDYN, WDYA) (requires SAPlink >= 0.1.3)](http://code.google.com/p/saplink-plugins/downloads/list?can=2&q=wdyn&colspec=Filename+Summary+Uploaded+Size+DownloadCount)
